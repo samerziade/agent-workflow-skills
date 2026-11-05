@@ -1,0 +1,8 @@
+profile:
+disallowedTools: Edit, Write, NotebookEdit
+name: ticket-updater
+model: haiku
+<profile>/tracker.md
+## Transition
+## Comment
+<UNSET:

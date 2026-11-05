@@ -1,0 +1,35 @@
+HARD GATE
+profile-path.sh
+/flow:init
+flow:ticket-fetcher
+delegation: inline
+flow:worktree-setup
+worktrees.md
+docs-pattern.md
+flow:proposal-audits
+--collect
+Locality
+Size
+No new decision
+No owner
+Same risk class
+Testable here
+flow:proposal-reviewer
+general-purpose
+flow:database-reviewer
+flow:blast-radius-reviewer
+flow:abuse-reviewer
+What you must NOT delegate
+verification.md
+forge.md
+flow:pr-creator
+flow:bot-review-waiter
+flow:review-fanout
+skipped
+strip a leading `#`
+Project reviewers
+<profile>/reviewers/*.md
+runs when
+pr: <pr-number>
+last path segment
+passing `profile: <profile>`

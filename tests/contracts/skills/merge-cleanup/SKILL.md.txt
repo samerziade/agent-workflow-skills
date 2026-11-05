@@ -1,0 +1,14 @@
+forge.md
+gates.md
+CI status
+CI rerun
+## Merge
+flow:worktree-teardown
+archive
+docs-pattern.md
+List review threads
+conflicting paths
+already `MERGED`
+headRefName
+headRefOid
+merge-base --is-ancestor HEAD "<head-oid>"

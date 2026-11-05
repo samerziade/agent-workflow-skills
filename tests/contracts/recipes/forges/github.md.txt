@@ -1,0 +1,7 @@
+## Find PR
+--json number,url,headRefName,headRefOid,state,title,body
+https://<host>/<owner>/<repo>/blob/<branch>/<path>
+git fetch origin && git merge --no-edit origin/<default-branch>
+conflicting paths
+never resolve them blindly
+gh pr view <pr-number> --json state,mergedAt,headRefOid

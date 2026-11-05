@@ -1,0 +1,7 @@
+profile:
+disallowedTools: Edit, Write, NotebookEdit
+name: pr-creator
+model: haiku
+<profile>/forge.md
+## Open PR
+<UNSET:

@@ -1,0 +1,4 @@
+can a user or API caller observe something new
+Bug is orthogonal
+always Task
+<!-- init-owned -->

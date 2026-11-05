@@ -1,0 +1,9 @@
+happy path
+failure path
+edge
+boundary
+Coverage that cannot see the bug
+mocked on both sides
+testing.md
+When you were given `profile:`
+Any other non-zero exit

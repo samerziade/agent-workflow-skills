@@ -1,0 +1,12 @@
+{
+  "name": "agent-workflow-skills",
+  "description": "Personal marketplace for the flow agent workflow plugin.",
+  "owner": { "name": "Samer Ziade" },
+  "plugins": [
+    {
+      "name": "flow",
+      "source": "./",
+      "description": "Personal agent workflow: ticket-to-merge skills, role agents and worktree helpers."
+    }
+  ]
+}

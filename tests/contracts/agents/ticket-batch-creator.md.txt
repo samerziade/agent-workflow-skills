@@ -1,0 +1,11 @@
+profile:
+disallowedTools: Edit, Write, NotebookEdit
+name: ticket-batch-creator
+model: sonnet
+<profile>/tracker.md
+## Create
+## Link parent
+## Link blocked-by
+<UNSET:
+## Update body
+as a unit

@@ -1,0 +1,3 @@
+${CLAUDE_PLUGIN_ROOT}/scripts/worktree-teardown.sh
+.claude/worktree-hooks/pre-remove.sh
+whatever the merge style

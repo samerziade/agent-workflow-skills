@@ -1,0 +1,17 @@
+profile:
+disallowedTools: Edit, Write, NotebookEdit
+name: ticket-fetcher
+model: sonnet
+<profile>/tracker.md
+## Fetch
+# Brief: <ticket-id> — <title>
+**Parent epic:** <ticket-id or "none">
+## Goal
+## Acceptance criteria
+## Files and paths mentioned
+## Dependencies
+## Decisions from comments
+## Open questions
+## Epic context
+<UNSET:
+strip a leading `#`

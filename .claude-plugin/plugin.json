@@ -1,0 +1,8 @@
+{
+  "name": "flow",
+  "version": "0.1.0",
+  "description": "Personal agent workflow: ticket-to-merge skills, role agents and worktree helpers for Claude Code.",
+  "author": { "name": "Samer Ziade" },
+  "repository": "https://github.com/samerziade/agent-workflow-skills",
+  "dependencies": ["superpowers@claude-plugins-official"]
+}

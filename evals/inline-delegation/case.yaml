@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: inline-delegation
+description: "With delegation set to inline in tracker.md, implement-issue runs Phase 1 (the ticket fetch) in the main session from the profile's Fetch section and never dispatches flow:ticket-fetcher."
+tags: [implement-issue, phase-1]
+context:
+  scaffold_script: scaffold.sh

@@ -1,0 +1,5 @@
+${CLAUDE_PLUGIN_ROOT}/scripts/worktree-names.sh
+${CLAUDE_PLUGIN_ROOT}/scripts/worktree-setup.sh
+ticket-id
+.claude/worktree-hooks/post-create.sh
+Never read, write, or reason about

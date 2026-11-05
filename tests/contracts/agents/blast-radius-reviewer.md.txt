@@ -1,0 +1,16 @@
+mode: proposal
+mode: diff
+profile:
+file:line
+never edits
+tools: Read, Grep, Glob, Bash
+model: opus
+<UNSET:
+standard incomplete:
+ignored
+Before reporting any finding, open the full file
+no issues
+name: blast-radius-reviewer
+<profile>/navigation.md
+twins
+<profile>/README.md

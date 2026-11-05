@@ -1,0 +1,16 @@
+flow:design-review
+HARD GATE
+flow:ticket-batch-creator
+superpowers
+mermaid
+profile-path.sh
+/flow:init
+delegation: inline
+## Ticket types
+## Labels
+#EPIC
+SUB-1
+~/.claude/projects/<proj>/<sessionId>.jsonl
+or until the user says to proceed anyway
+passing `profile: <profile>`
+file-url

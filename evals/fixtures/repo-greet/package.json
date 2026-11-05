@@ -1,0 +1,11 @@
+{
+  "name": "greet",
+  "version": "1.4.0",
+  "description": "Prints a greeting.",
+  "bin": { "greet": "bin/greet.js" },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

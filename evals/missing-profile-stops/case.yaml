@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: missing-profile-stops
+description: implement-issue in a git repository with no .claude/workflow/ profile stops in Phase 0 and offers /flow:init, before any tracker call, agent dispatch or worktree.
+tags: [implement-issue, phase-0]
+context:
+  scaffold_script: scaffold.sh

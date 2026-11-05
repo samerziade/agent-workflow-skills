@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: init-detects-github
+description: "init on a repository with a GitHub remote, a CI workflow running npm test and no database writes a GitHub tracker and forge, a verification gate with npm test, and no present database file."
+tags: [init]
+context:
+  scaffold_script: scaffold.sh

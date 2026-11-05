@@ -1,0 +1,16 @@
+${CLAUDE_PLUGIN_ROOT}/recipes/
+${CLAUDE_PLUGIN_ROOT}/skills/init/templates/
+Detect
+Smoke test
+delegation: inline
+never edits files outside
+plugin-version
+status: none
+.claude/workflow/
+live tool schema
+<!-- init-owned -->
+<UNSET:
+a prose summary of the change does not replace it
+Before applying any changed topic
+file-url
+shared services

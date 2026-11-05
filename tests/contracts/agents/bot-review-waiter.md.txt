@@ -1,0 +1,13 @@
+profile:
+disallowedTools: Edit, Write, NotebookEdit
+name: bot-review-waiter
+model: haiku
+<profile>/forge.md
+## Identity
+## Request
+## Settled when
+VERDICT=READY
+VERDICT=TIMEOUT
+<UNSET:
+BOT_COMMENT_COUNT=<n>
+pr: <number>

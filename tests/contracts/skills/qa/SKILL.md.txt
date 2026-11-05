@@ -1,0 +1,13 @@
+qa.md
+driver: browser
+Phase A
+Phase B
+Phase C
+Phase D
+Phase E
+Sonnet
+Opus
+--isolated
+QA skipped: no qa.md
+driver <x> not supported in v1
+captured by `## Find PR`

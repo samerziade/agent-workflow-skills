@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: init-rerun-preserves-edits
+description: "init re-run on a valid profile keeps a hand-added README glossary entry and shows a per-topic diff (verification.md lacks a template section)."
+tags: [init, rerun]
+context:
+  scaffold_script: scaffold.sh
