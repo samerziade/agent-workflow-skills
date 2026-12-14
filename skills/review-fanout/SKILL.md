@@ -140,7 +140,13 @@ Collect the findings from every reviewer (the abuse review's `## Abuse review` s
   grep -rniE '\*\*tracked\*\*.*pending filing' <follow-up marker location>
   ```
 
-  The pattern catches the exact marker `**tracked**, *pending filing*` and any loose spelling of it. Each hit is a disposition still waiting for its ticket. List the hits for the user and, once they confirm, file each one through `/flow:create-ticket`, passing `profile: <profile>`, and write its link in place of the marker, all **before** step 5's push. If the PR has no proposal artifact at that location (no active change), skip the check and record "follow-up check skipped: no proposal artifact for this PR". If you cannot tell which artifact is this PR's, ask; never grep a neighbour's.
+  The pattern catches the exact marker `**tracked**, *pending filing*` and any loose spelling of it. Each hit is a disposition still waiting for its ticket. List the hits for the user and ask, for each, whether to file it or fold it into this PR. Folding in is the user's call; never fold one in unasked. File each one to be filed through `/flow:create-ticket`, passing `profile: <profile>`, and write its link in place of the marker. For each one the user folds in:
+
+  1. **Revise the whole artifact**, as `/flow:implement-issue` Phase 4 step 3.4 describes: scope, disposition **fixed here (folded: F<n>)** in place of the marker, tasks and their tests, and the behaviour-doc delta. In `openspec` that is `proposal.md`, `design.md`, `tasks.md` and the spec delta (a new spec gets an ADDED delta); then run the validation `<profile>/docs-pattern.md` `## Proposal artifact` names and fix what it reports.
+  2. **Implement it with its tests**, per `<profile>/testing.md`.
+  3. **Re-review it.** In one message, re-dispatch the step 2 panel over the updated diff (each `Runs when` condition re-checked against it), plus `flow:proposal-reviewer` with `mode: diff`, `worktree: <worktree>`, `profile: <profile>` and `artifact: <artifact>`, so the code is checked against the revised promise. The same unbiased framing applies. Triage their findings as above.
+
+  All of this happens **before** step 5's push. If the PR has no proposal artifact at that location (no active change), skip the check and record "follow-up check skipped: no proposal artifact for this PR". If you cannot tell which artifact is this PR's, ask; never grep a neighbour's.
 
 This flow never archives the proposal. Archiving or moving it from a branch that is behind the default branch replaces a behaviour doc wholesale with a delta drafted against an older base, silently resurrecting whatever an intervening change removed. What happens after merge is `<profile>/docs-pattern.md` `## After merge`, run on up-to-date main by `/flow:merge-cleanup`.
 
@@ -181,7 +187,7 @@ Report to the user:
 
 - what each reviewer found (abuse and project reviewers included), what was fixed, and what was rejected, with the reason;
 - the `flow:resolve-pr-comments` summary: threads addressed, declined, skipped;
-- accepted risks and the tickets that track them (without `<profile>/public-surface.md`, the line for the user to add to the PR description); follow-ups filed in step 4, with their links;
+- accepted risks and the tickets that track them (without `<profile>/public-surface.md`, the line for the user to add to the PR description); follow-ups filed in step 4, with their links; follow-ups folded in at step 4, with the artifact files revised and the re-review's findings;
 - the local gate result, command by command, and the checks left to CI;
 - the QA subagent's report, or "QA skipped: no qa.md";
 - **every step that was skipped, and why**, one line each, for example: "abuse review skipped: no public-surface.md", "database review skipped: diff does not match database.md detection rule", "project reviewer `<file>` skipped: <reason>", "follow-up check skipped: no proposal artifact for this PR", "QA skipped: no qa.md", "smoke test pending: user chose to continue". Write "nothing skipped" when that is true;
